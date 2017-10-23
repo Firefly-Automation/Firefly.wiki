@@ -1,3 +1,7 @@
+All the devices have been fully tested and verified to work with Firefly. Many other devices will also work with firefly. 
+
+We recommend Aeotec devices due to their configurability and enhanced compatibility with Firefly.
+
 ## Aeotec
 ### Door/Window Sensors
 * [ZW112 Gen6](https://aeotec.com/smallest-door-window-sensor)
