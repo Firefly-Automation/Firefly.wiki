@@ -22,3 +22,14 @@
 
 ### Motion Sensors
 * ZW6302* *Work in progress
+
+## Ecolink
+### Motion Sensors
+* PIR-ZWAVE2 
+
+### Door/Window Sensors
+* Ecolink Door/Window 
+* Ecolink Door/WIndow Plus
+
+## Leviton
+* DZS-15* *Not Recommended 
