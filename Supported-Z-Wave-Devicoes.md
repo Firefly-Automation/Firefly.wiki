@@ -13,8 +13,12 @@
 ### Water Sensors
 * [DSB45 Gen5](https://www.amazon.com/Aeotec-Water-Sensor-Z-Wave-Flood/dp/B00H3TJ3P4)
 
+
 ## GE
 ### Dimmers
 * 14294
 * 12724
 * 12729
+
+### Motion Sensors
+* ZW6302* *Work in progress
