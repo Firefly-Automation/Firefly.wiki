@@ -25,11 +25,11 @@
 
 ## Ecolink
 ### Motion Sensors
-* PIR-ZWAVE2 
+* [PIR-ZWAVE2](https://www.amazon.com/Z-wave-Install-Immunity-Detector-PIRZWAVE2-5-ECO/dp/B00FB1TBKS/?th=1) 
 
 ### Door/Window Sensors
-* Ecolink Door/Window 
-* Ecolink Door/WIndow Plus
+* [DWZWAVE2-ECO](https://www.amazon.com/Ecolink-Intelligent-Technology-Operated-DWZWAVE2-ECO/dp/B00HPIYJWU)
+* [DWZWAVE2.5-ECO](https://www.amazon.com/Ecolink-Intelligent-Technology-Operated-DWZWAVE2-ECO/dp/B01N5HB4U5?th=1)
 
 ## Leviton
 * DZS-15* *Not Recommended 
